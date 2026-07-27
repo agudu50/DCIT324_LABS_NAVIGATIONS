@@ -31,7 +31,7 @@ export default function CoursesScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
   heading: { fontSize: 22, fontWeight: 'bold', marginBottom: 12 },
-  row: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderColor: '#eee' },
+  row: { flexDirection: 'row', alignItems: 'center', paddingVertical: 8, borderBottomWidth: 2, borderColor: '#eee' },
   code: { width: 90, fontSize: 13, fontWeight: '700', color: '#333' },
   title: { flex: 1, fontSize: 14, color: '#444' },
   credits: { fontSize: 13, color: '#888' },
